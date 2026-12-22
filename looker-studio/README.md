@@ -2,7 +2,7 @@
 
 Chart whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name your company, next to the rest of your marketing reporting.
 
-[Broadcastwell](https://broadcastwell.com) asks the questions your buyers ask when they build a shortlist, records every answer with a receipt, and counts how often your B2B software company is named. This Looker Studio data source reads those measurements through the read only [Broadcastwell API](https://app.broadcastwell.com/developers).
+[Broadcastwell](https://broadcastwell.com) asks the questions your buyers ask when they build a shortlist, records every answer with a receipt, and counts how often your company is named. This Looker Studio data source reads those measurements through the read only [Broadcastwell API](https://app.broadcastwell.com/developers).
 
 > Status: built and tested, not yet published to the Looker Studio connector gallery. You can deploy it to your own Google account in a few minutes; see [DEPLOY.md](DEPLOY.md).
 
