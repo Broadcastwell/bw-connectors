@@ -4,6 +4,8 @@ Put your AI answer measurements where your team already works.
 
 [Broadcastwell](https://broadcastwell.com) measures whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name your company when buyers ask shortlist questions, and keeps a receipt for every answer. The connectors in this repository read those measurements through the public, read only [Broadcastwell API](https://app.broadcastwell.com/developers) and bring them into the tools you use for reporting and automation.
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## What the connectors give you
 
 - **Every measurement, with its evidence.** Runs, run summaries, per question results, receipts with the answer text and cited addresses, who was named instead, cited sources, fixes, history, alerts and proof experiments.
