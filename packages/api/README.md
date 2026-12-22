@@ -2,7 +2,7 @@
 
 A small JavaScript client for the [Broadcastwell API](https://app.broadcastwell.com/developers). No dependencies. Works in Node 18 and later, browsers and workers. Google Apps Script code that must return synchronously, such as a Looker Studio connector, uses the shared routes table instead (see looker-studio/).
 
-Broadcastwell measures whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name a B2B software company when buyers ask shortlist questions, and keeps a receipt for every answer. This client reads those measurements: runs, summaries, questions, receipts, who was named instead, cited sources, fixes, history, alerts and proof experiments.
+Broadcastwell measures whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name a company when buyers ask shortlist questions, and keeps a receipt for every answer. This client reads those measurements: runs, summaries, questions, receipts, who was named instead, cited sources, fixes, history, alerts and proof experiments.
 
 - One method per API route, generated from the [OpenAPI document](https://app.broadcastwell.com/api/v1/openapi.json).
 - `paginate()` follows `pagination.next_cursor` for you.

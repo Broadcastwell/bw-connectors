@@ -2,7 +2,7 @@
 
 Put your AI answer measurements where your team already works.
 
-[Broadcastwell](https://broadcastwell.com) measures whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name your B2B software company when buyers ask shortlist questions, and keeps a receipt for every answer. The connectors in this repository read those measurements through the public, read only [Broadcastwell API](https://app.broadcastwell.com/developers) and bring them into the tools you use for reporting and automation.
+[Broadcastwell](https://broadcastwell.com) measures whether ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name your company when buyers ask shortlist questions, and keeps a receipt for every answer. The connectors in this repository read those measurements through the public, read only [Broadcastwell API](https://app.broadcastwell.com/developers) and bring them into the tools you use for reporting and automation.
 
 ## What the connectors give you
 
