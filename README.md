@@ -14,6 +14,8 @@ Does AI name your company when buyers ask? [Check my company, free](https://app.
 - **One source of routes.** Every connector reads the same routes table, generated from the [OpenAPI document](https://app.broadcastwell.com/api/v1/openapi.json).
 - **A demo you can run now.** The public demo key `bwp_demo_kalvenor_sample` reads the Kalvenor sample account. Kalvenor is fictional sample data.
 
+[Look up a public domain with n8n, Zapier or Make](packages/api/examples/absence-index). Try the Absence Index without a Broadcastwell account or API key.
+
 ## Connectors
 
 | Connector | Folder | What it does |

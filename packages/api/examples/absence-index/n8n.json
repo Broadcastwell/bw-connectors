@@ -1,0 +1,60 @@
+{
+  "name": "Check a public domain in the Broadcastwell Absence Index",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "4ed04511-c011-4c55-99ef-38fc9952e815",
+      "name": "Run once",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://app.broadcastwell.com/api/v1/index/lookup",
+        "authentication": "none",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "domain",
+              "value": "hubspot.com"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "9c3a2c2e-3a30-4243-b8ad-b787cdea6222",
+      "name": "Look up the domain",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        300,
+        0
+      ],
+      "notesInFlow": true,
+      "notes": "Edit the domain under Query Parameters. Inspect the full JSON output. A false found value means the release has no data for this domain."
+    }
+  ],
+  "connections": {
+    "Run once": {
+      "main": [
+        [
+          {
+            "node": "Look up the domain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
